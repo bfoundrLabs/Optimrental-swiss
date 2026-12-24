@@ -29,9 +29,9 @@ export const metadata: Metadata = {
     title: "Optimrental - Car Rental & Shuttle",
     description: "Affordable rates • Top-notch service • Switzerland",
     icons: {
-        icon: [{ url: '/optimrental-logo.png', type: 'image/png' }],
-        shortcut: '/favicon.ico',
-        apple: '/optimrental-logo.png',
+        // iPhones only accept a PNG here and round the corners themselves.
+        icon: [{ url: '/favicon.ico?v=2', sizes: '48x48' }, { url: '/icon.svg?v=2', type: 'image/svg+xml', sizes: 'any' }],
+        apple: '/apple-touch-icon.png?v=2',
     }
 };
 
@@ -53,11 +53,6 @@ export default async function LocaleLayout({
 
     return (
         <html lang={locale} className="scroll-smooth" data-scroll-behavior="smooth" suppressHydrationWarning>
-            <head>
-                <link rel="icon" type="image/png" href="/optimrental-logo.png" />
-                <link rel="shortcut icon" type="image/png" href="/favicon.ico" />
-                <link rel="apple-touch-icon" href="/optimrental-logo.png" />
-            </head>
             <body className={`${geistSans.variable} ${geistMono.variable} ${hostGrotesk.variable} antialiased min-h-screen bg-slate-50 text-slate-900`} suppressHydrationWarning>
                 <NextIntlClientProvider messages={messages}>
                     {children}

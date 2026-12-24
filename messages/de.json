@@ -69,5 +69,172 @@
       "confirm": "Bestätigen",
       "cancel": "Stornieren"
     }
+  },
+  "Site": {
+    "nav": {
+      "title": "Menü",
+      "start": "Startseite",
+      "fleet": "Fahrzeuge",
+      "services": "Leistungen",
+      "contact": "Kontakt",
+      "book": "Buchen",
+      "menu": "Menü öffnen",
+      "close": "Menü schliessen",
+      "language": "Sprache",
+      "home": "Optimrental Startseite"
+    },
+    "meta": {
+      "homeTitle": "Autovermietung & Shuttle in der Schweiz | Optimrental",
+      "homeDescription": "Auto, Personenbus, Transporter oder Wohnmobil in der Schweiz mieten oder einen Shuttle buchen. Alle Fahrzeuge und Tagespreise ansehen und online buchen.",
+      "fleetTitle": "Fahrzeuge und Tagespreise | Optimrental",
+      "fleetDescription": "Alle Fahrzeuge von Optimrental in der Schweiz im Vergleich: Autos, Personenbusse, Transporter und Wohnmobil mit Sitzen, Getriebe und Preis pro Tag.",
+      "vehicleTitle": "{name} mieten | Optimrental",
+      "vehicleDescription": "{name} in der Schweiz mieten, ab CHF {price} pro Tag. Fotos und Details ansehen, Datum wählen und online buchen.",
+      "bookTitle": "Fahrzeug buchen | Optimrental",
+      "bookDescription": "Fahrzeug, Startdatum und Anzahl Tage wählen, Gesamtpreis sehen und die Buchung an Optimrental senden."
+    },
+    "hero": {
+      "line1": "Die Schweiz",
+      "line2": "im eigenen Tempo",
+      "text": "Autos, Busse und Wohnmobil mieten in der ganzen Schweiz, dazu Flughafen-Shuttle und Chauffeurservice.",
+      "book": "Fahrzeug buchen",
+      "see": "Fahrzeuge ansehen",
+      "photo": "Kurvige Passstrasse in den Schweizer Alpen"
+    },
+    "fleet": {
+      "title": "Wählen Sie Ihr Fahrzeug",
+      "pageTitle": "Alle Fahrzeuge",
+      "pageText": "Alle Preise gelten pro Tag. Öffnen Sie ein Fahrzeug für Fotos und Details oder buchen Sie es direkt über das Plus.",
+      "perDay": "pro Tag",
+      "filter": "Nach Art filtern",
+      "bookName": "{name} buchen",
+      "kinds": {
+        "all": "Alle",
+        "car": "Autos",
+        "van": "Personenbusse",
+        "motorhome": "Wohnmobil",
+        "cargo": "Transporter"
+      },
+      "empty": "Die Fahrzeugliste kann gerade nicht geladen werden. Schreiben Sie uns, wir helfen Ihnen gerne bei der Buchung:"
+    },
+    "motorhome": {
+      "title": "Das Bett fährt mit",
+      "text": "Ein Rimor Wohnmobil auf Ford Transit Basis, mit Küche, Kühlschrank und Bad mit Dusche. Dazu ein grosses Bett im Heck, ein Doppelbett über der Fahrerkabine und eine umbaubare Sitzecke.",
+      "book": "Wohnmobil buchen",
+      "cta": "Details ansehen",
+      "living": "Wohnbereich",
+      "dining": "Essbereich",
+      "bed": "Bett im Heck",
+      "seats": "Sitzecke und Leiter zum oberen Bett",
+      "livingAlt": "Wohnbereich im Wohnmobil",
+      "diningAlt": "Essbereich im Wohnmobil mit Blick zur Fahrerkabine",
+      "bedAlt": "Bett im Heck des Wohnmobils",
+      "seatsAlt": "Sitzecke und Leiter zum Bett über der Fahrerkabine"
+    },
+    "services": {
+      "title": "Selbst fahren oder fahren lassen",
+      "from": "ab",
+      "rental": {
+        "title": "Standardmiete",
+        "text": "Zuverlässige und hochwertige Fahrzeuge für den täglichen Gebrauch."
+      },
+      "airport": {
+        "title": "Flughafen-Shuttle",
+        "text": "Pünktlicher und bequemer Transport zu allen Schweizer Flughäfen."
+      },
+      "chauffeur": {
+        "title": "Premium-Chauffeur",
+        "text": "Erstklassiger Chauffeurservice für Ihre Geschäftstermine."
+      }
+    },
+    "steps": {
+      "title": "In drei Schritten zum Fahrzeug",
+      "one": {
+        "title": "Auswählen",
+        "text": "Fahrzeug, Startdatum und Anzahl Tage wählen. Den Gesamtpreis sehen Sie sofort."
+      },
+      "two": {
+        "title": "Absenden",
+        "text": "Angaben ausfüllen und Buchung senden. Sie erhalten eine E‑Mail, dass sie bei uns eingegangen ist."
+      },
+      "three": {
+        "title": "Bestätigung",
+        "text": "Wir prüfen die Verfügbarkeit und bestätigen Ihre Buchung per E‑Mail."
+      }
+    },
+    "contact": {
+      "title": "Fragen vor der Buchung?",
+      "phone": "Telefon",
+      "area": "Einsatzgebiet",
+      "cities": "Zürich, Basel, Genf, Bern, Lugano, St. Moritz"
+    },
+    "footer": {
+      "rights": "Alle Rechte vorbehalten."
+    },
+    "vehicle": {
+      "back": "Alle Fahrzeuge",
+      "book": "Fahrzeug buchen",
+      "features": "Ausstattung",
+      "year": "Jahrgang",
+      "gearbox": "Getriebe",
+      "fuel": "Treibstoff",
+      "seats": "Sitze",
+      "size": "Länge, Breite, Höhe",
+      "weight": "Leergewicht",
+      "maxWeight": "Max. Gesamtgewicht",
+      "euro": "Abgasnorm",
+      "winterReady": "Wintertauglich",
+      "winterTires": "Winterreifen",
+      "studded": "Winterreifen mit Spikes",
+      "childSeat": "Platz für Kindersitz",
+      "photos": "Fotos",
+      "photo": "{name}, Foto {n}",
+      "count": "{n} von {total}",
+      "previous": "Vorheriges Foto",
+      "next": "Nächstes Foto",
+      "others": "Ähnliche Grösse"
+    },
+    "book": {
+      "title": "Fahrzeug buchen",
+      "text": "Drei kurze Schritte. Wir bestätigen Ihre Buchung per E‑Mail.",
+      "close": "Buchung schliessen",
+      "steps": {
+        "vehicle": "Fahrzeug",
+        "dates": "Datum",
+        "details": "Angaben"
+      },
+      "headings": {
+        "1": "Welches Fahrzeug?",
+        "2": "Wann geht es los?",
+        "3": "Ihre Angaben"
+      },
+      "perDay": "pro Tag",
+      "days": "Anzahl Tage",
+      "dayCount": "{count, plural, one {# Tag} other {# Tage}}",
+      "fewer": "Ein Tag weniger",
+      "more": "Ein Tag mehr",
+      "name": "Vor- und Nachname",
+      "email": "E‑Mail",
+      "mobile": "Handynummer",
+      "licence": "Führerausweisnummer",
+      "nationality": "Nationalität",
+      "next": "Weiter",
+      "back": "Zurück",
+      "submit": "Buchung absenden",
+      "sending": "Wird gesendet",
+      "noVehicle": "Noch kein Fahrzeug gewählt",
+      "needVehicle": "Bitte wählen Sie zuerst ein Fahrzeug.",
+      "needDate": "Bitte wählen Sie ein Startdatum.",
+      "success": "Ihre Buchung wurde gesendet",
+      "successText": "Sie erhalten in Kürze eine E‑Mail. Danach prüfen wir die Verfügbarkeit und bestätigen.",
+      "error": "Die Buchung konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie uns.",
+      "finish": "Fertig",
+      "empty": "Die Fahrzeugliste kann gerade nicht geladen werden. Bitte schreiben Sie uns:"
+    },
+    "notFound": {
+      "title": "Diese Seite gibt es nicht",
+      "text": "Der Link ist vielleicht veraltet oder das Fahrzeug ist nicht mehr verfügbar.",
+      "cta": "Alle Fahrzeuge ansehen"
+    }
   }
 }

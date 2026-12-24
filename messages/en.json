@@ -69,5 +69,172 @@
       "confirm": "Confirm",
       "cancel": "Cancel"
     }
+  },
+  "Site": {
+    "nav": {
+      "title": "Menu",
+      "start": "Home",
+      "fleet": "Vehicles",
+      "services": "Services",
+      "contact": "Contact",
+      "book": "Book",
+      "menu": "Open menu",
+      "close": "Close menu",
+      "language": "Language",
+      "home": "Optimrental home"
+    },
+    "meta": {
+      "homeTitle": "Car Rental & Shuttle in Switzerland | Optimrental",
+      "homeDescription": "Rent a car, passenger van, cargo van or motorhome in Switzerland, or book a shuttle. See every vehicle and its daily price, then book online with Optimrental.",
+      "fleetTitle": "Vehicles and Daily Prices | Optimrental",
+      "fleetDescription": "Compare all Optimrental vehicles in Switzerland: cars, passenger vans, a cargo van and a motorhome, with seats, gearbox and price per day.",
+      "vehicleTitle": "Rent the {name} | Optimrental",
+      "vehicleDescription": "{name} for rent in Switzerland from CHF {price} per day. See photos and details, choose your dates and book online.",
+      "bookTitle": "Book a Vehicle | Optimrental",
+      "bookDescription": "Choose your vehicle, start date and number of days, see the total price and send your booking to Optimrental."
+    },
+    "hero": {
+      "line1": "See Switzerland",
+      "line2": "at your own pace",
+      "text": "Car, van and motorhome rental across Switzerland, plus airport shuttle and chauffeur service.",
+      "book": "Book a vehicle",
+      "see": "See vehicles",
+      "photo": "Winding pass road through the Swiss Alps"
+    },
+    "fleet": {
+      "title": "Choose your vehicle",
+      "pageTitle": "All vehicles",
+      "pageText": "Every price is per day. Open a vehicle for photos and details, or tap the plus to book it.",
+      "perDay": "per day",
+      "filter": "Filter by type",
+      "bookName": "Book {name}",
+      "kinds": {
+        "all": "All",
+        "car": "Cars",
+        "van": "Passenger vans",
+        "motorhome": "Motorhome",
+        "cargo": "Cargo van"
+      },
+      "empty": "The vehicle list cannot be loaded right now. Please write to us and we will help you book:"
+    },
+    "motorhome": {
+      "title": "Bring your bed along",
+      "text": "A Rimor motorhome on a Ford Transit chassis, with a kitchen, a fridge and a bathroom with shower. There is a large bed at the back, a double bed above the cabin and a dining area that converts.",
+      "book": "Book the motorhome",
+      "cta": "See details",
+      "living": "Living area",
+      "dining": "Dining area",
+      "bed": "Bed at the back",
+      "seats": "Seats and ladder to the upper bed",
+      "livingAlt": "Living area of the motorhome",
+      "diningAlt": "Dining area of the motorhome with view to the cabin",
+      "bedAlt": "Bed at the back of the motorhome",
+      "seatsAlt": "Seats and a ladder to the bed above the cabin"
+    },
+    "services": {
+      "title": "Drive yourself or be driven",
+      "from": "from",
+      "rental": {
+        "title": "Standard rental",
+        "text": "Reliable, high-quality vehicles for everyday use."
+      },
+      "airport": {
+        "title": "Airport shuttle",
+        "text": "Punctual, comfortable transport to all Swiss airports."
+      },
+      "chauffeur": {
+        "title": "Premium chauffeur",
+        "text": "First-class chauffeur service for your business appointments."
+      }
+    },
+    "steps": {
+      "title": "Three steps to your vehicle",
+      "one": {
+        "title": "Choose",
+        "text": "Pick a vehicle, a start date and the number of days. You see the total price straight away."
+      },
+      "two": {
+        "title": "Send",
+        "text": "Fill in your details and send the booking. You get an email that it has arrived."
+      },
+      "three": {
+        "title": "Confirmation",
+        "text": "We check availability and confirm your booking by email."
+      }
+    },
+    "contact": {
+      "title": "Questions before you book?",
+      "phone": "Phone",
+      "area": "Where we work",
+      "cities": "Zürich, Basel, Geneva, Bern, Lugano, St. Moritz"
+    },
+    "footer": {
+      "rights": "All rights reserved."
+    },
+    "vehicle": {
+      "back": "All vehicles",
+      "book": "Book this vehicle",
+      "features": "Equipment",
+      "year": "Year",
+      "gearbox": "Gearbox",
+      "fuel": "Fuel",
+      "seats": "Seats",
+      "size": "Length, width, height",
+      "weight": "Empty weight",
+      "maxWeight": "Max. gross weight",
+      "euro": "Emission class",
+      "winterReady": "Winter ready",
+      "winterTires": "Winter tyres",
+      "studded": "Studded winter tyres",
+      "childSeat": "Space for a child seat",
+      "photos": "Photos",
+      "photo": "{name}, photo {n}",
+      "count": "{n} of {total}",
+      "previous": "Previous photo",
+      "next": "Next photo",
+      "others": "Similar size"
+    },
+    "book": {
+      "title": "Book a vehicle",
+      "text": "Three short steps. We confirm your booking by email.",
+      "close": "Close booking",
+      "steps": {
+        "vehicle": "Vehicle",
+        "dates": "Dates",
+        "details": "Details"
+      },
+      "headings": {
+        "1": "Which vehicle?",
+        "2": "When does it start?",
+        "3": "Your details"
+      },
+      "perDay": "per day",
+      "days": "Number of days",
+      "dayCount": "{count, plural, one {# day} other {# days}}",
+      "fewer": "One day less",
+      "more": "One day more",
+      "name": "Full name",
+      "email": "Email",
+      "mobile": "Mobile number",
+      "licence": "Driving licence number",
+      "nationality": "Nationality",
+      "next": "Next",
+      "back": "Back",
+      "submit": "Send booking",
+      "sending": "Sending",
+      "noVehicle": "No vehicle chosen yet",
+      "needVehicle": "Please choose a vehicle first.",
+      "needDate": "Please choose a start date.",
+      "success": "Your booking has been sent",
+      "successText": "You will receive an email shortly. We then check availability and confirm.",
+      "error": "The booking could not be sent. Please try again or write to us.",
+      "finish": "Done",
+      "empty": "The vehicle list cannot be loaded right now. Please write to us:"
+    },
+    "notFound": {
+      "title": "This page does not exist",
+      "text": "The link may be out of date, or the vehicle is no longer available.",
+      "cta": "See all vehicles"
+    }
   }
 }

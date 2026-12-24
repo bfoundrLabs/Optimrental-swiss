@@ -50,7 +50,7 @@ export default function Footer() {
                     </div>
 
                     {/* Built by bfoundr · Grown by 7raa */}
-                    <div className="c16 on-dark"><a href="https://bfoundr.com" target="_blank" rel="noopener" aria-label="Built by bfoundr">Built by <span className="lg bf">bf<span className="o"></span>undr</span></a><a href="https://7raa.com" target="_blank" rel="noopener" aria-label="Grown by 7raa">Grown by <span className="lg sr">7RAA</span></a></div>
+                    <div className="c16 on-dark"><a href="https://bfoundr.com" target="_blank" rel="noopener" aria-label="Built by bfoundr">Built by <span className="lg bf">bf<span className="o">o</span>undr</span></a><a href="https://7raa.com" target="_blank" rel="noopener" aria-label="Grown by 7raa">Grown by <span className="lg sr">7RAA</span></a></div>
 
                     {/* Legal Links */}
                     <div className="flex gap-8 text-[10px] font-black uppercase tracking-[0.2em] text-slate-400">
